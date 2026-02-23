@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abdullah Yehia Mohamed | Front-End Developer</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header>
+      <h2>Abdullah Yehia</h2>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="btn" id="themeToggle">Mode</button>
+    </header>
+
+    <section class="hero">
+      <h1 id="typing"></h1>
+      <p>I build modern and interactive websites.</p>
+      <a href="#contact"><button class="btn">Hire Me</button></a>
+    </section>
+
+    <section id="about" class="section" data-aos="fade-up">
+      <h2>About Me</h2>
+      <p>
+        I'm Abdullah Yehia Mohamed, passionate about Front-End development. I
+        create interactive websites using HTML, CSS, and JavaScript.
+      </p>
+    </section>
+
+    <section id="services" class="section" data-aos="fade-up">
+      <h2>Services</h2>
+      <div class="cards">
+        <div class="card">Responsive Web Design</div>
+        <div class="card">Front-End Development</div>
+        <div class="card">UI/UX Enhancements</div>
+      </div>
+    </section>
+
+    <section id="projects" class="section" data-aos="fade-up">
+      <h2>Projects</h2>
+      <div class="cards">
+        <div class="card">
+          <img
+            src="https://via.placeholder.com/250x150.png?text=Landing+Page"
+            alt="Landing Page"
+          />
+          <h3>Landing Page</h3>
+          <a href="#" class="btn">View Project</a>
+        </div>
+        <div class="card">
+          <img
+            src="https://via.placeholder.com/250x150.png?text=Landing+Page"
+            alt="Landing Page"
+          />
+          <h3>Landing Page</h3>
+          <a href="https://www.example1.com" target="_blank" class="btn"
+            >View Project</a
+          >
+        </div>
+
+        <div class="card">
+          <img
+            src="https://via.placeholder.com/250x150.png?text=To-Do+App"
+            alt="To-Do App"
+          />
+          <h3>To-Do App</h3>
+          <a href="https://www.example2.com" target="_blank" class="btn"
+            >View Project</a
+          >
+        </div>
+
+        <div class="card">
+          <img
+            src="https://via.placeholder.com/250x150.png?text=Portfolio+Website"
+            alt="Portfolio Website"
+          />
+          <h3>Portfolio Website</h3>
+          <a href="https://www.example3.com" target="_blank" class="btn"
+            >View Project</a
+          >
+        </div>
+        <div class="card">
+          <img
+            src="https://via.placeholder.com/250x150.png?text=Portfolio+Website"
+            alt="Portfolio Website"
+          />
+          <h3>Portfolio Website</h3>
+          <a href="#" class="btn">View Project</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section" data-aos="fade-up">
+      <h2>Contact Me</h2>
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+      <p id="successMessage"></p>
+    </section>
+
+    <footer>© 2026 Abdullah Yehia Mohamed</footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script>
+      (function () {
+        emailjs.init('WD4uc6yC45Xn_mson');
+      })();
+    </script>
+    <script src="main.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({ duration: 1000, once: true });
+    </script>
+  </body>
+</html>
